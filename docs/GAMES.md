@@ -38,6 +38,7 @@
 | BioShock 2 Remastered | ✅ Works (tested on the Steam version) | Unreal Engine 2.5 (modified) | x86 | 32-bit: use the **x86** release (`Gyro4All-v<version>-x86.zip`). Install in `Build\Final`, next to `Bioshock2HD.exe`. |
 | BioShock Infinite | ✅ Works (tested on the Steam version) | Unreal Engine 3 (modified) | x86 | 32-bit: use the **x86** release (`Gyro4All-v<version>-x86.zip`). Install in `Binaries\Win32`, next to `BioShockInfinite.exe`. |
 | Borderlands 4 | ✅ Works | Unreal Engine 5 | x64 | Install in `OakGame\Binaries\Win64`, next to `Borderlands4.exe`. Single-player only: never play online co-op with it. |
+| Boomerang X | ✅ Works | Unity (Mono) | x84 | Install next to `Boomerang X.exe` in the game's main folder | TESTING | NOT WORKING PROBE |
 | Call of Juarez (2006) | ✅ Works (GOG version, DX10. No controller support, needs a remapper.) | Chrome Engine 3 | x86 |  32-bit: use the **x86** release (`Gyro4All-v<version>-x86.zip`). Install next to `CoJ_DX10.exe` and `CoJ.exe`. No gyro in duels and no zoom compensation. |
 | Call of Juarez: Bound in Blood | ✅ Works (tested on the GOG version) | Chrome Engine 4 | x86 | 32-bit: use the **x86** release (`Gyro4All-v<version>-x86.zip`). Install next to `CoJBiBGame_x86.exe`. |
 | Call of Juarez: Gunslinger | ✅ Works (tested on the GOG version) | Chrome Engine 5 | x86 | 32-bit: use the **x86** release (`Gyro4All-v<version>-x86.zip`). Install next to `CoJGunslinger.exe`. Duels not supported |
